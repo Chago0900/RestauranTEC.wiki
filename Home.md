@@ -113,11 +113,10 @@ N = "italiano" .
 **Ejemplo:**
 
 ## 1.2 - Descripción de las estructuras de datos desarrolladas.
-Los restaurantes contienen una lista con toda la información. Esto debido a que consideramos que sería más sencillo de manejar la base de datos de esa manera. 
-
-Por lo tanto, cada vez que se requiere de un dato de los restaurantes entonces se recorre la lista para obtenerlo.
+La información de cada restaurante se encuentra en listas. Esto debido a que consideramos que sería más sencillo manejar la base de datos de esta manera, se recorre la lista sin necesidad de recorrer de recorrer otras listas dentro de la principal. 
+Además, la oración de entrada del usuario también se divide en palabra por palabra, como elementos de una lista. Al igual que los restaurantes, el manejo de las palabras de entrada resulta más sencillo de manejar y recorrer.
+Por lo tanto, cada vez que se requiere de un dato de los restaurantes entonces se recorre la lista  para obtenerlo.
 ## 1.3 - Descripción detallada del algoritmo general de solución.
-
 El algoritmo es bastante sencillo.
 
 En la base de datos no pueden haber más de dos coincidencias de restaurantes respecto a un dato por lo que el SE sólo hará dos preguntas máximo.
@@ -150,6 +149,8 @@ repeticiones_aux([Head|Tail], L, M) :-
 
 ## 1.6 - Problemas solucionados.
 ## 1.7 - Conclusiones y Recomendaciones del proyecto.
+### Recomendaciones
+
 ## 2 - Bitácoras.
 ### 2.1 - Bitácora de reuniones.
 `7 de octubre.`

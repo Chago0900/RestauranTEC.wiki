@@ -127,8 +127,8 @@ En caso de que la primera vez encuentre solamente una coincidencia entonces no a
 ## 1.4 - Problemas sin solución.
 
 ## 1.5 - Plan de Actividades.
-|  Tarea|Descripción  | Tiempo estimado| Encargado|
-|--|--|--|--|--|
+|  Tarea | Descripción  | Tiempo estimado| Encargado|
+|--|--|--|--|
 |Investigación introductoria  | Investigar sobre analisis de palabras clave en Prolog y sistemas expertos. | Uno o dos dias.| Ambos |
 |Elaboración de la base de datos|Tomar los restaurantes de ejemplo  y montar una base de datos en Prolog.|2 h| Santiago
 |Mejorar la base de datos|Agregar bebidas y ampliar la gama de restaurantes.|2h|Tomás

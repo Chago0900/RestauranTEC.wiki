@@ -126,14 +126,13 @@ La idea consiste en revisar en cada respuesta del usuario las palabras que se en
 En caso de que la primera vez encuentre solamente una coincidencia entonces no avanzará a la siguiente pregunta.
 
 ## 1.4 - Problemas sin solución.
-La siguiente función tenía como objetivo recibir la oración del usuario, encontrar si existe
+La siguiente función tenía como objetivo recibir la oración del usuario, encontrar si existe alguna palabra que se encuentre en la base de datos de los restaurantes, y si se encontrara una, contar la cantidad de veces que se repite en la base de datos. El principal problema al implementar la función fue manejar los valores de la base de datos de los restaurantes.
+
 repeticiones(X, L):-
     \+ (L = 0).
 repeticiones (X, L) :-
     M = findall(Y, restaurante(Y), L),
     repeticiones_aux(X, 0, M),
-
-
 repeticiones_aux([Head|Tail], L, M) :-
     identifier(Head, M, 0, Z),
     repeticiones()

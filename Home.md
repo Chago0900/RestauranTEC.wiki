@@ -121,10 +121,22 @@ Por lo tanto, cada vez que se requiere de un dato de los restaurantes entonces s
 El algoritmo es bastante sencillo.
 
 En la base de datos no pueden haber más de dos coincidencias de restaurantes respecto a un dato por lo que el SE sólo hará dos preguntas máximo.
+La idea consiste en revisar en cada respuesta del usuario las palabras que se encuentran en la base de datos de la aplicación, cuando se encuentra la palabra, se llama a una función que se encraga de contar la cantidad de veces que se repite la palabra, o viéndolo de otra forma, si ese valor se encuentra en varios restaurantes, si lo anterior es verdadero, el algoritmo lanzará otra pregunta, con la intención de encontrar una palabra que, se encuentre en la base de datos, y ademàs, que solamente un restaurante posea ese valor. Al encontrar el valor que solamente solamente se encuentra en un restaurante de la base de datos, se asegura que la única opción, según las escogencias del usuario, sea el restaurante que se caracteriza por este valor.
 
 En caso de que la primera vez encuentre solamente una coincidencia entonces no avanzará a la siguiente pregunta.
 
 ## 1.4 - Problemas sin solución.
+La siguiente función tenía como objetivo recibir la oración del usuario, encontrar si existe
+repeticiones(X, L):-
+    \+ (L = 0).
+repeticiones (X, L) :-
+    M = findall(Y, restaurante(Y), L),
+    repeticiones_aux(X, 0, M),
+
+
+repeticiones_aux([Head|Tail], L, M) :-
+    identifier(Head, M, 0, Z),
+    repeticiones()
 
 ## 1.5 - Plan de Actividades.
 |  Tarea | Descripción  | Tiempo estimado| Encargado|

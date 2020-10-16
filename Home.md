@@ -13,9 +13,8 @@
 
 **Tarea 2: RestauranTEC.**
 
-**Estudiantes:**
-- Santiago Brenes Torres (2019063875)
-- Tomás Segura Monge (2018099729)
+![restaurantec](https://user-images.githubusercontent.com/38998436/96320590-08316080-0fd0-11eb-9007-22d7b5d4f8dc.png)
+
 
 
 # Documentación.
